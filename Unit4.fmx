@@ -1,0 +1,257 @@
+object RankingPage: TRankingPage
+  Left = 0
+  Top = 0
+  Caption = 'Form4'
+  ClientHeight = 879
+  ClientWidth = 1114
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object RankingLabel: TLabel
+    StyledSettings = [FontColor]
+    Position.X = 8.000000000000000000
+    Size.Width = 273.000000000000000000
+    Size.Height = 49.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 36.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    Text = 'Top Ranking'
+    TabOrder = 0
+  end
+  object Panel1: TPanel
+    Position.X = 88.000000000000000000
+    Position.Y = 285.000000000000000000
+    Size.Width = 1018.000000000000000000
+    Size.Height = 70.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 1
+  end
+  object Panel2: TPanel
+    Position.X = 88.000000000000000000
+    Position.Y = 129.000000000000000000
+    Size.Width = 1018.000000000000000000
+    Size.Height = 70.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 10
+  end
+  object Panel4: TPanel
+    Position.X = 88.000000000000000000
+    Position.Y = 51.000000000000000000
+    Size.Width = 1018.000000000000000000
+    Size.Height = 70.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 9
+  end
+  object Panel3: TPanel
+    Position.X = 88.000000000000000000
+    Position.Y = 207.000000000000000000
+    Size.Width = 1018.000000000000000000
+    Size.Height = 70.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 8
+  end
+  object Panel5: TPanel
+    Position.X = 88.000000000000000000
+    Position.Y = 441.000000000000000000
+    Size.Width = 1018.000000000000000000
+    Size.Height = 70.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 7
+  end
+  object Panel6: TPanel
+    Position.X = 88.000000000000000000
+    Position.Y = 363.000000000000000000
+    Size.Width = 1018.000000000000000000
+    Size.Height = 70.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 6
+  end
+  object Panel7: TPanel
+    Position.X = 88.000000000000000000
+    Position.Y = 519.000000000000000000
+    Size.Width = 1018.000000000000000000
+    Size.Height = 70.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 5
+  end
+  object Panel8: TPanel
+    Position.X = 88.000000000000000000
+    Position.Y = 597.000000000000000000
+    Size.Width = 1018.000000000000000000
+    Size.Height = 70.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 4
+  end
+  object Panel9: TPanel
+    Position.X = 88.000000000000000000
+    Position.Y = 675.000000000000000000
+    Size.Width = 1018.000000000000000000
+    Size.Height = 70.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 3
+  end
+  object Panel10: TPanel
+    Position.X = 88.000000000000000000
+    Position.Y = 753.000000000000000000
+    Size.Width = 1018.000000000000000000
+    Size.Height = 70.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 2
+  end
+  object ComboBox1: TComboBox
+    Position.X = 256.000000000000000000
+    Position.Y = 21.000000000000000000
+    TabOrder = 11
+    object RangeLabel: TLabel
+      StyledSettings = [FontColor]
+      Position.Y = -21.000000000000000000
+      TextSettings.Font.Family = 'Arial'
+      TextSettings.Font.Size = 16.000000000000000000
+      TextSettings.Font.StyleExt = {00070000000000000002000000}
+      Text = 'Range'
+      TabOrder = 86
+    end
+  end
+  object Rank1: TLabel
+    StyledSettings = [FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 57.000000000000000000
+    Size.Width = 72.000000000000000000
+    Size.Height = 64.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = '1'
+    TabOrder = 21
+  end
+  object Label1: TLabel
+    StyledSettings = [FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 201.000000000000000000
+    Size.Width = 72.000000000000000000
+    Size.Height = 64.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = '3'
+    TabOrder = 20
+  end
+  object Label2: TLabel
+    StyledSettings = [FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 129.000000000000000000
+    Size.Width = 72.000000000000000000
+    Size.Height = 64.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = '2'
+    TabOrder = 12
+  end
+  object Label3: TLabel
+    StyledSettings = [FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 285.000000000000000000
+    Size.Width = 72.000000000000000000
+    Size.Height = 64.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = '4'
+    TabOrder = 19
+  end
+  object Label4: TLabel
+    StyledSettings = [FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 369.000000000000000000
+    Size.Width = 72.000000000000000000
+    Size.Height = 64.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = '5'
+    TabOrder = 18
+  end
+  object Label5: TLabel
+    StyledSettings = [FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 441.000000000000000000
+    Size.Width = 72.000000000000000000
+    Size.Height = 64.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = '6'
+    TabOrder = 17
+  end
+  object Label6: TLabel
+    StyledSettings = [FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 525.000000000000000000
+    Size.Width = 72.000000000000000000
+    Size.Height = 64.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = '7'
+    TabOrder = 16
+  end
+  object Label7: TLabel
+    StyledSettings = [FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 597.000000000000000000
+    Size.Width = 72.000000000000000000
+    Size.Height = 64.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = '8'
+    TabOrder = 15
+  end
+  object Label8: TLabel
+    StyledSettings = [FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 675.000000000000000000
+    Size.Width = 72.000000000000000000
+    Size.Height = 64.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = '9'
+    TabOrder = 14
+  end
+  object Label9: TLabel
+    StyledSettings = [FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 759.000000000000000000
+    Size.Width = 72.000000000000000000
+    Size.Height = 64.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = '10'
+    TabOrder = 13
+  end
+end

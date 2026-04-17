@@ -1,0 +1,159 @@
+object TimerPage: TTimerPage
+  Left = 0
+  Top = 0
+  ClientHeight = 486
+  ClientWidth = 665
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object TimerPLabel: TLabel
+    StyledSettings = [FontColor]
+    Position.X = 256.000000000000000000
+    Position.Y = 40.000000000000000000
+    Size.Width = 153.000000000000000000
+    Size.Height = 73.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 36.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = 'Timer'
+    TabOrder = 2
+  end
+  object StartButton: TButton
+    Position.X = 154.000000000000000000
+    Position.Y = 264.000000000000000000
+    Size.Width = 89.000000000000000000
+    Size.Height = 89.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 3
+    Text = 'Start'
+    TextSettings.Trimming = None
+    OnClick = StartButtonClick
+  end
+  object StopButton: TButton
+    Position.X = 400.000000000000000000
+    Position.Y = 264.000000000000000000
+    Size.Width = 89.000000000000000000
+    Size.Height = 89.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 4
+    Text = 'Stop/Submit'
+    TextSettings.Trimming = None
+    OnClick = StopButtonClick
+  end
+  object MinLabel: TLabel
+    StyledSettings = [Style, FontColor]
+    Position.X = 264.000000000000000000
+    Position.Y = 176.000000000000000000
+    Size.Width = 153.000000000000000000
+    Size.Height = 41.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.HorzAlign = Center
+    Text = '0'
+    TabOrder = 7
+  end
+  object SecLabel: TLabel
+    StyledSettings = [Style, FontColor]
+    Position.X = 464.000000000000000000
+    Position.Y = 176.000000000000000000
+    Size.Width = 137.000000000000000000
+    Size.Height = 41.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.HorzAlign = Center
+    Text = '0'
+    TabOrder = 8
+  end
+  object Label1: TLabel
+    StyledSettings = [Style, FontColor]
+    Position.X = 184.000000000000000000
+    Position.Y = 168.000000000000000000
+    Size.Width = 120.000000000000000000
+    Size.Height = 49.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.HorzAlign = Center
+    Text = ':'
+    TabOrder = 9
+  end
+  object Label2: TLabel
+    StyledSettings = [Style, FontColor]
+    Position.X = 384.000000000000000000
+    Position.Y = 176.000000000000000000
+    Size.Width = 120.000000000000000000
+    Size.Height = 33.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.HorzAlign = Center
+    Text = ':'
+    TabOrder = 10
+  end
+  object Timer1: TTimer
+    Enabled = False
+    OnTimer = Timer1Timer
+    Left = 488
+    Top = 56
+  end
+  object LevelPanel: TPanel
+    Position.X = 184.000000000000000000
+    Position.Y = 256.000000000000000000
+    Size.Width = 289.000000000000000000
+    Size.Height = 153.000000000000000000
+    Size.PlatformDefault = False
+    Visible = False
+    TabOrder = 5
+    object LevelComboBox: TComboBox
+      Items.Strings = (
+        'On-Level'
+        'Honors'
+        'AP'
+        'IB')
+      Position.X = 21.000000000000000000
+      Position.Y = 51.000000000000000000
+      Size.Width = 249.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+    end
+    object LevelLabel: TLabel
+      StyledSettings = [FontColor]
+      Position.X = 8.000000000000000000
+      Position.Y = 8.000000000000000000
+      TextSettings.Font.Family = 'Arial'
+      TextSettings.Font.Size = 16.000000000000000000
+      Text = 'Course Level'
+      TabOrder = 1
+    end
+    object PointSubmitButton: TButton
+      Position.X = 96.000000000000000000
+      Position.Y = 104.000000000000000000
+      Size.Width = 89.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 2
+      Text = 'Submit'
+      TextSettings.Trimming = None
+      OnClick = PointSubmitButtonClick
+    end
+  end
+  object HourLabel: TLabel
+    StyledSettings = [Style, FontColor]
+    Position.X = 50.000000000000000000
+    Position.Y = 176.000000000000000000
+    Size.Width = 153.000000000000000000
+    Size.Height = 41.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Arial'
+    TextSettings.Font.Size = 48.000000000000000000
+    TextSettings.HorzAlign = Center
+    Text = '0'
+    TabOrder = 6
+  end
+end
